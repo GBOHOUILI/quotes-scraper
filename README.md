@@ -159,7 +159,7 @@ scraper-project
   - `scraper.py` : Logique de scraping avec Playwright.
   - `supabase_client.py` : Connexion et requêtes Supabase.
   - `test_scraper_playwright.py`, `test_supabase.py` : Tests unitaires pour le scraping et Supabase.
-  - `test.jpg` : Image de test (à confirmer si utilisée dans le projet).
+  - `test.jpg` : Image de test.
   - `requirements.txt` : Dépendances Python.
 
 - **frontend/** : Application Nuxt.js.

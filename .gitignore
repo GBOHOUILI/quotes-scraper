@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.pot
+
+# Virtual environments
+venv/
+env/
+ENV/
+backend/venv/
+
+# Node / Nuxt / Frontend
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.npm/
+.nuxt/
+.next/# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Autres fichiers à éviter
+*.log
+.env
+
+*.lock
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+venv/
+backend/venv/
+venv/
+backend/venv/
